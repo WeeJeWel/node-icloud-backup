@@ -1,6 +1,10 @@
 {
   "name": "icloud-backup",
   "version": "1.6.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WeeJeWel/node-icloud-backup.git"
+  },
   "scripts": {
     "start": "node ./bin/icloud-backup.mjs",
     "build:docker": "docker build -t icloud-backup .",
