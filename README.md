@@ -38,12 +38,11 @@ If you have Node.js already installed, run:
 ```bash
 $ npx -y icloud-backup \
   --username "john.doe@gmail.com" \
-  --password "abcd efgh ijkl mnop" \
   --filepath "~/Backups/iCloud/" \
   --services "drive,photos"
 ```
 
-> The first time you will need to enter your 2FA code manually.
+> The first time you will be prompted for your password and, if required, a 2FA code. The session is saved in `<filepath>/.credentials`; the password is not saved. Later runs can omit both username and password. When Apple rejects the saved session, run interactively to sign in again. Unattended runs exit with an error when credentials or 2FA are needed. You can still supply `--password` or `ICLOUD_BACKUP_PASSWORD` for unattended authentication.
 
 > Hint: You can schedule this in a cronjob for automated backups.
 
@@ -54,7 +53,6 @@ If you prefer Docker, this is an example how to run:
 ```bash
 $ docker run -it \
   --env ICLOUD_BACKUP_USERNAME="john.doe@gmail.com" \
-  --env ICLOUD_BACKUP_PASSWORD="abcd efgh ijkl mnop" \
   --env ICLOUD_BACKUP_FILEPATH="/backups" \
   --volume="~/Backups/iCloud/:/backups/" \
   ghcr.io/weejewel/icloud-backup

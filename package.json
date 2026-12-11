@@ -1,11 +1,12 @@
 {
   "name": "icloud-backup",
-  "version": "1.6.1",
+  "version": "1.7.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/WeeJeWel/node-icloud-backup.git"
   },
   "scripts": {
+    "test": "node --test test/*.test.mjs",
     "start": "node ./bin/icloud-backup.mjs",
     "build:docker": "docker build -t icloud-backup .",
     "start:docker": "docker compose up"
@@ -19,7 +20,7 @@
   "dependencies": {
     "commander": "^12.1.0",
     "fs-extra": "^11.2.0",
-    "icloudjs": "github:weejewel/icloud.js#feature/shared-albums",
+    "icloudjs": "github:weejewel/icloud.js#956f383657258744388586abd2c5aab7a1142bf9",
     "input": "^1.0.1",
     "node-fetch": "^2.7.0",
     "p-queue": "^8.0.1"
