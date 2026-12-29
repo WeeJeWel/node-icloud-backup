@@ -1,6 +1,6 @@
 {
   "name": "icloud-backup",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/WeeJeWel/node-icloud-backup.git"
@@ -20,7 +20,7 @@
   "dependencies": {
     "commander": "^12.1.0",
     "fs-extra": "^11.2.0",
-    "icloudjs": "github:weejewel/icloud.js#956f383657258744388586abd2c5aab7a1142bf9",
+    "icloudjs": "github:weejewel/icloud.js#1ed1b08db1f9e3088bfad107afe6dc1c3849cf4d",
     "input": "^1.0.1",
     "node-fetch": "^2.7.0",
     "p-queue": "^8.0.1"
